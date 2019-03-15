@@ -7,6 +7,13 @@ My main objective with this project is to use an NFC shield and an Arduino to ma
 3. Allow for multiple tags to open certain "doors"
 4. Connection to the internet
 
+### Items Needed
+1. Arduino Uno
+2. NFC Shield
+3. NFC tags
+4. Arduino WIFI module
+
+
 ## Additional Features if time allows
 1. Allow an Admin tag to make changes
 2. Display a GUI on a screen
