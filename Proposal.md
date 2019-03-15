@@ -1,0 +1,2 @@
+# Main Objective:
+My main objective with this project is to use an NFC shield and an Arduino to make an embedded system. This system will be able to scan NFC tags of any type and check if the tag scanned matches one from a list that will be saved on a centralized database. 
